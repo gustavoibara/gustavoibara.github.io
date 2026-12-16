@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade · ContentOS Publisher</title>
+  <meta name="description" content="Política de Privacidade do ContentOS Publisher.">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade</h1>
+    <p class="subtitulo">ContentOS Publisher · atualizada em 16 de dezembro de 2026</p>
+
+    <p>Esta política explica como o ContentOS Publisher usa os dados de uma conta Google quando o dono de um canal do YouTube autoriza o aplicativo. O ContentOS Publisher é uma ferramenta de uso pessoal: ele só é usado pelo próprio autor, no próprio canal.</p>
+
+    <h2>Uso dos Serviços de API do YouTube</h2>
+    <p>O aplicativo usa os Serviços de API do YouTube. Ao autorizá-lo, você concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>. Os dados tratados pelo Google seguem a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+    <h2>Quais dados são acessados</h2>
+    <ul>
+      <li><strong>Permissão solicitada:</strong> somente <code>https://www.googleapis.com/auth/youtube.upload</code>, que permite enviar vídeos e miniaturas ao canal autorizado.</li>
+      <li>O aplicativo <strong>não</strong> lê e-mails, contatos, histórico, comentários, inscritos, estatísticas nem outros vídeos do canal.</li>
+      <li>Depois de cada envio, o aplicativo recebe do YouTube o identificador e o status do vídeo enviado, para confirmar que o envio deu certo.</li>
+    </ul>
+
+    <h2>Como os dados são usados</h2>
+    <ul>
+      <li>Os dados são usados apenas para enviar ao canal do autor os vídeos que ele mesmo produziu e escolheu publicar.</li>
+      <li>Nenhum dado é vendido, compartilhado com terceiros, usado para publicidade ou usado para treinar modelos de inteligência artificial.</li>
+      <li>O uso de dados obtidos das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</li>
+    </ul>
+
+    <h2>Armazenamento e segurança</h2>
+    <ul>
+      <li>O token de atualização da autorização fica guardado de forma criptografada nos segredos (Secrets) do GitHub Actions do repositório do projeto. Ele não é gravado em código, em arquivos públicos nem em mensagens.</li>
+      <li>O token de acesso, que expira em cerca de uma hora, existe só na memória durante o envio e é descartado em seguida.</li>
+      <li>O identificador e o status dos vídeos enviados podem ficar registrados nos logs do projeto, para conferência do autor.</li>
+    </ul>
+
+    <h2>Como revogar o acesso</h2>
+    <p>Você pode remover a autorização a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Depois disso, o aplicativo não consegue mais enviar vídeos. Os vídeos já enviados continuam no canal, sob o controle do dono do canal.</p>
+
+    <h2>Exclusão de dados</h2>
+    <p>Ao revogar o acesso, o token de atualização deixa de funcionar e é apagado dos segredos do projeto. Os registros de envio podem ser apagados a pedido do dono do canal.</p>
+
+    <h2>Alterações e contato</h2>
+    <p>Mudanças nesta política são publicadas nesta página, com a data atualizada. Dúvidas podem ser enviadas por uma <a href="https://github.com/gustavoibara/gustavoibara.github.io/issues">issue neste repositório</a>.</p>
+
+    <footer>
+      <p><a href="index.html">Voltar à página inicial</a></p>
+    </footer>
+  </main>
+</body>
+</html>
